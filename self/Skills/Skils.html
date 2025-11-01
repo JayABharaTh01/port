@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Title</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+        <style>
+            *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            height: 100vh;
+            background-color: rgb(0,0,0.2);
+            color: aliceblue;
+            display: flex;
+            justify-content: center;
+            overflow: hidden;
+       }
+       .separator  {
+            width: 700px;
+            position: relative;
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .separator h2{
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: 600;
+            font-size: 5em;
+            letter-spacing: 0.5em;
+            font-style: italic;
+            color: #fff;
+            text-shadow: 0px 0px 10px rgb(14, 230, 230),
+            0px 0px 20px rgb(70, 192, 192),
+            0px 0px 40px rgb(133, 226, 226),
+            0px 0px 60px rgb(57, 105, 105) ;     
+        }
+        .separator h2::before{
+            content: attr(data-text);
+            position: absolute;
+            color: #fff;
+            width: 500px;
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: #fff 4px solid;
+            animation: animate 8s linear infinite ;
+            box-shadow: 0px 0px 10px rgb(14, 230, 230),
+            0px 0px 20px rgb(70, 192, 192),
+            0px 0px 40px rgb(101, 151, 151),
+            0px 0px 60px rgb(57, 105, 105) ;   
+        }
+        @keyframes animate {
+            0%,10%,100%{
+                width: 0;
+            }
+            70%,90%{
+                width:70%;
+            }
+        }
+        .skill{
+            width: 20px;
+        }
+        </style>
+    </head>
+
+    <body>
+        <header>
+            <!-- place navbar here -->
+        </header>
+        <main>
+            <section id="skills">
+                <div class="separator">
+                    <div class="lightbar">
+                        <h2  data-text="Skills">Skills</h2>
+                    </div>
+                    
+                    <div class="topLayer"></div>
+                </div>
+                <div class="Tools-box">
+                    <div class="programming-languages">
+                        <div class="skill-title">
+                            <h4>Programming Languages</h4> 
+                        </div>
+                        <div class="skill">
+                            <img src="/self/images/java.png" alt="JAVA"/>
+                            <img src="/self/images//python.png" alt="python"/>
+                        </div>
+                    </div>
+        
+                    <!-- <div class="wec-dev">
+                        <div class="skill-title">
+                            <h4>Web Development</h4> 
+                        </div>
+                        <div class="skill">
+                            <img src="images/js.webp" alt="JavaScript"/>
+                        </div>
+                        <div class="skill">
+                            <img src="images/html5.png" alt="HTML"/>
+                        </div>
+                        <div class="skill">
+                            <img src="images/css3.png"  alt="CSS"/>
+                        </div>
+                        <div class="skill">
+                            <img src="images/react.png" alt="React"/>
+                        </div>
+                        <div class="skill">
+                            <img src="images/boot.png" alt="Bootstrap"/>
+                        </div>
+                    </div>
+        
+                    <div class="database">
+                        <div class="skill-title">
+                            <h4>DataBase</h4> 
+                        </div>
+                        <div class="skill">
+                            <img src="images/mysql.png" alt="MYSQL"/>
+                        </div>
+                    </div>
+        
+                    <div class="BackEnd">
+                        <div class="skill-title">
+                            <h4>BackEnd dev</h4> 
+                        </div>
+                        <div class="skill">
+                            <img src="images/spring.png" alt="SpringBoot"/>
+                        </div>
+                        <div class="skill">
+                            <img src="images/maven.png" alt="Maven"/>
+                            
+                        </div>
+                    </div> -->
+                </div>            
+            </section>
+        </main>
+        <footer>
+            <!-- place footer here -->
+        </footer>
+        <!-- Bootstrap JavaScript Libraries -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>

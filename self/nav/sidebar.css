@@ -1,0 +1,82 @@
+@import url(https://fonts.googleapis.com/css?family=Inter:100,200,300,400,regular,500,600,700,800,900);
+@import url(https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Arrows:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jaro:opsz@6..72&family=Noto+Color+Emoji&family=Parkinsans:wght@300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+HR+Lijeva:wght@100..400&family=Protest+Revolution&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap);
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: beige;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+}
+.sidebar{
+    width: 256px;
+    height: 100vh;
+    display: flex;
+    background-color: azure;
+    padding: 24px;
+    border-radius: 30px;
+}
+.sidebar .head{
+    display: flex;
+    gap: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f6f6f6;
+}
+.user-img{
+    
+}
+
+
+.social-media {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .social-login-icons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .socialcontainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+  }
+  
+  .icon svg {
+    width: 2em;
+    height: 2em;
+    transition: transform 0.3s ease;
+  }
+  
+  .icon svg:hover {
+    transform: scale(1.2);
+  }
+  
+  @media (max-width: 768px) {
+    .socialcontainer {
+      margin: 5px;
+    }
+    .icon svg {
+      width: 1.5em;
+      height: 1.5em;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .icon svg {
+      width: 1.2em;
+      height: 1.2em;
+    }
+  }
+  

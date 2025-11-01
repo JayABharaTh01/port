@@ -1,0 +1,53 @@
+
+/* skills */
+.skills{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 1em;
+    background-color: var();
+}
+.skill-card-container{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 80px 20px;
+}
+.skill{
+  display: flex;
+  flex-direction: column;
+  width: 150px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.skill img{
+  cursor: cell;
+  width: 110px;
+  height: 100px;
+  object-fit: contain;
+  filter:grayscale(100%);
+  margin-bottom: 15px;
+  overflow-clip-margin: content-box;
+  overflow: clip;
+  border-radius: 25px;
+  background: linear-gradient(145deg, #f0f0f0, #cacaca);
+  box-shadow:  7px 7px 37px #0411d1,-7px -7px 37px #ffffff;
+  transition: transform 400ms ease-in-out, filter 400ms ease-in-out;
+}
+.skill img:hover{
+  transform: scale(1.2);
+  filter: grayscale(0%);
+}
+.skill p{ 
+  margin: 0;
+  font-weight: 400;
+  font-size: 24px;
+  text-align: center;
+  line-height: 36px;
+  letter-spacing: 1px;
+}
+.animate__animated.animate__bounce {
+  --animate-duration: 2s;
+}

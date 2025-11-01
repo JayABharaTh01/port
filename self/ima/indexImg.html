@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: rgb(19, 18, 18);
+            color:white;
+        }
+        .skill-title{
+            font-size: 30px;
+            display: inline-block;
+            margin: 20px;
+        }
+        .skill{
+            display: flex;
+            align-content: center;
+            align-items: center;
+            justify-content: center;
+        }
+        .text{
+            overflow: hidden;
+            font-size: 2.5rem;
+            font-weight: 500;
+            border-right:0.15rem solid rgb(14, 230, 230);
+            white-space: wrap;
+            animation: typing 5s steps(40,end) infinite;
+        }
+        @keyframes typing{
+            from {
+                width: 0;
+            }
+            to{
+                width: 100%;
+            }
+        }
+        .card{
+            width: 150px;
+            margin: 5px;
+            border-radius: 10px;
+            /* box-shadow: 10px 10px 10px rgb(224, 158, 158);  */
+            position: relative;
+            filter: drop-shadow(10px 10px 10px rgb(231, 75, 75));
+        }
+        /* img{
+            mix-blend-mode: color-dodge; 
+            filter: grayscale(100%);
+            filter: drop-shadow(1px 1px 20px red);
+        }
+        img:hover{
+            transform: scale(2);
+            box-shadow: 0 10px 20px red;
+        }
+        img:hover img{
+            filter: grayscale(0);
+        }
+        
+        img {
+            filter: grayscale(0);
+            transition: all .3s ease;
+        } */
+    </style>
+</head>
+<body>
+    <section id="skills">
+        <div class="separator">
+            <div class="lightbar"></div>
+            <h2  data-text="Skills">Skills</h2>
+            <div class="topLayer"></div>
+        </div>
+        <div class="Tools-box">
+            <div class="programming-languages">
+                <div class="skill-title">
+                    <h4 class="text">Programming Languages</h4> 
+                </div>
+                <div class="skill">
+                    <img class="card" src="images/java.png" alt="JAVA"/>
+                    <img class="card"src="images/python.png" alt="python"/>
+                </div>
+                
+                <div class="skill-title">
+                    <h4 class="text">Web Development</h4> 
+                </div>
+                <div class="skill">
+                    <img class="card"src="images/js.webp" alt="JavaScript"/>
+                    <img class="card"src="images/html5.png" alt="HTML"/>
+                    <img class="card"src="images/css3.png"  alt="CSS"/>
+                    <img class="card"src="images/react.png" alt="React"/>
+                    <img class="card"src="images/boot.png" alt="Bootstrap"/>
+                </div>
+                <div class="skill-title">
+                    <h4 class="text">DataBase</h4> 
+                </div>
+                <div class="skill">
+                    <img class="card"src="images/mysql.png" alt="MYSQL"/>
+                </div>
+                <div class="skill-title">
+                    <h4 class="text">BackEnd dev</h4> 
+                </div>
+                <div class="skill">
+                    <img class="card"src="images/maven.png" alt="Maven"/>
+                    <img class="card"src="images/spring.png" alt="SpringBoot"/>
+                </div>
+            </div>
+        </div>            
+    </section>
+</body>
+</html>

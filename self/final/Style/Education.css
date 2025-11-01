@@ -1,0 +1,70 @@
+
+/* 
+Education */
+.edu-body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-color);
+    width: 100%;
+  }
+  .edu-description{
+    align-items: flex-start;
+    flex: 0.65 1;
+    flex-direction: column;
+    margin-left: 7%;
+    padding: 2rem;
+  }
+  .edu-card{
+    align-items: flex-start;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: row;
+    height: 140px;
+    justify-content: flex-start;
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+    width: 90%;
+    background-color: var(--second-bg-color);
+    transition: var(--bg-color),1s ease-in-out;
+  }
+  .edi-card-info{
+    margin-left: .6rem;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-bottom: 2px;
+  }
+  .edi-card-info h3{
+    font-size: 2.5rem;
+  }
+  .edi-card-info h4{
+    font-size: 1.5rem;
+  }
+  .edi-card-info p{
+    font-size: 1rem;
+  }
+  .edu-image{
+    box-sizing: border-box;
+    flex: 0.35 1;
+    margin-top: 1rem;
+    padding: auto;
+    pointer-events: none;
+  }
+  .edu-image img{
+    width: 500px;
+  }
+  .edi-card-img{
+    align-items: center;
+    border-radius: 50%;
+    display: flex;
+    flex-shrink: 0;
+    height: 55px;
+    justify-content: center;
+    width: 55px;
+  }
+.edi-card-img svg{
+    width: 40px;
+}
